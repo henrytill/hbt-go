@@ -24,7 +24,7 @@ jobs:
           go-version-file: 'go.mod'
       - run: make all
       - run: make test
-      - uses: ./testdata/.github/actions/conformance
+      - uses: $/testdata/.github/actions/conformance
         with:
           binary: bin/hbt
   linux-flake:
